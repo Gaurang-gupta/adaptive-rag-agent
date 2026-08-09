@@ -1,0 +1,5 @@
+Artificial Intelligence is transforming software engineering.
+
+Retrieval-Augmented Generation (RAG) combines information retrieval with large language models.
+
+Adaptive RAG dynamically chooses retrieval strategies based on the user's query.
