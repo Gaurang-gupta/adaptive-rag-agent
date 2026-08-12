@@ -9,6 +9,7 @@ import { uploadRoutes } from "./routes/upload.js";
 import { initializeCollection } from "./services/qdrantService.js";
 import { searchRoutes } from "./routes/search.js";
 import { chatRoutes } from "./routes/chat.js";
+import { documentRoutes } from "./routes/documents.js";
 
 const app = Fastify({
     logger: true
@@ -24,6 +25,7 @@ await app.register(healthRoutes);
 await app.register(uploadRoutes);
 await app.register(searchRoutes);
 await app.register(chatRoutes);
+await app.register(documentRoutes);
 
 app.addHook("onClose", async () => {
     await prisma.$disconnect();
